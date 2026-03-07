@@ -68,3 +68,14 @@ bash scripts/export_patch.sh
 - 当前上游 `main` HEAD：`513645f2216658633cd37f3478ee44ea7f4b20f5`
 - 当前上游 `develop`：`b50a883381cd30e9e54eca3fec6573ef99ca973b`
 - 已看到标签：`0.1.0` (`6c0f8441822a1d2c4b71efefebc78efbc1634ee2`)
+
+## 当前已配置远端
+
+- `origin`: `git@github.com:guass9/jiuwenclaw.git`
+- `upstream`: `https://github.com/openJiuwen-ai/jiuwenclaw.git`
+
+## 当前已推送的维护分支
+
+- `mirror/site-packages-0.1.2`
+- `deploy/production`
+- `ops/source-mirror`

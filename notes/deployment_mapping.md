@@ -27,3 +27,10 @@
 - 官方源码：`https://github.com/openJiuwen-ai/jiuwenclaw`
 - 本地 upstream remote：`https://github.com/openJiuwen-ai/jiuwenclaw.git`
 - 当前探测到的上游 `main` HEAD：`513645f2216658633cd37f3478ee44ea7f4b20f5`
+
+
+## 当前 GitHub fork
+
+- GitHub fork：`https://github.com/guass9/jiuwenclaw`
+- origin remote：`git@github.com:guass9/jiuwenclaw.git`
+- 当前用于保存本机运行代码镜像的远端分支：`mirror/site-packages-0.1.2`

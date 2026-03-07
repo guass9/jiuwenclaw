@@ -77,3 +77,15 @@ bash scripts/export_patch.sh
 git -C /root/src/jiuwenclaw-live remote -v
 git -C /root/src/jiuwenclaw-live ls-remote --symref upstream HEAD
 ```
+
+## 远端现状
+
+- `origin`：`git@github.com:guass9/jiuwenclaw.git`
+- `upstream`：`https://github.com/openJiuwen-ai/jiuwenclaw.git`
+- 远端维护分支：
+  - `mirror/site-packages-0.1.2`
+  - `deploy/production`
+  - `ops/source-mirror`
+- 远端标签：
+  - `live-capture-2026-03-07`
+  - `live-source-clean-2026-03-07`
