@@ -20,3 +20,10 @@
 
 - 当前这是“本地镜像源码仓”，用于补丁追踪、回退、升级前对比、issue/PR 准备。
 - 后续更理想的方案是：从真正上游源码仓构建，而不是继续直接维护 site-packages 产物。
+
+
+## 官方上游仓库
+
+- 官方源码：`https://github.com/openJiuwen-ai/jiuwenclaw`
+- 本地 upstream remote：`https://github.com/openJiuwen-ai/jiuwenclaw.git`
+- 当前探测到的上游 `main` HEAD：`513645f2216658633cd37f3478ee44ea7f4b20f5`

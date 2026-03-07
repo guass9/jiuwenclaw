@@ -64,3 +64,16 @@ bash scripts/export_patch.sh
 - 这个仓库默认不追踪运行态会话和记忆数据
 - 运行态数据仍以 `/srv/apps/jiuwenclaw/data/` 和运行目录为准
 - 如果需要问题复盘，单独备份数据，不要直接提交到源码仓
+
+## 官方上游
+
+- 仓库地址：`https://github.com/openJiuwen-ai/jiuwenclaw`
+- 本地 remote 名称：`upstream`
+- 当前探测到的上游 `main` HEAD：`513645f2216658633cd37f3478ee44ea7f4b20f5`
+
+查看远端：
+
+```bash
+git -C /root/src/jiuwenclaw-live remote -v
+git -C /root/src/jiuwenclaw-live ls-remote --symref upstream HEAD
+```
