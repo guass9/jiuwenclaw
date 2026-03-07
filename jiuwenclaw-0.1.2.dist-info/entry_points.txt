@@ -1,0 +1,5 @@
+[console_scripts]
+jiuwenclaw-app = jiuwenclaw.app:main
+jiuwenclaw-init = jiuwenclaw.init_workspace:main
+jiuwenclaw-start = jiuwenclaw.start_services:main
+jiuwenclaw-web = jiuwenclaw.app_web:main

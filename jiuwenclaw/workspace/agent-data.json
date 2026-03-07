@@ -1,0 +1,48 @@
+{
+  "__root__": [
+    {
+      "name": "SOUL.md",
+      "path": "workspace/agent/SOUL.md",
+      "isMarkdown": true
+    }
+  ],
+  "memory": [
+    {
+      "name": "memory.db",
+      "path": "workspace/agent/memory/memory.db",
+      "isMarkdown": false
+    },
+    {
+      "name": "memory.db-shm",
+      "path": "workspace/agent/memory/memory.db-shm",
+      "isMarkdown": false
+    },
+    {
+      "name": "memory.db-wal",
+      "path": "workspace/agent/memory/memory.db-wal",
+      "isMarkdown": false
+    },
+    {
+      "name": "MEMORY.md",
+      "path": "workspace/agent/memory/MEMORY.md",
+      "isMarkdown": true
+    },
+    {
+      "name": "USER.md",
+      "path": "workspace/agent/memory/USER.md",
+      "isMarkdown": true
+    }
+  ],
+  "skills/financial-document-parser": [
+    {
+      "name": "financial_parser.py",
+      "path": "workspace/agent/skills/financial-document-parser/financial_parser.py",
+      "isMarkdown": false
+    },
+    {
+      "name": "SKILL.md",
+      "path": "workspace/agent/skills/financial-document-parser/SKILL.md",
+      "isMarkdown": true
+    }
+  ]
+}
