@@ -58,3 +58,9 @@ bash scripts/export_patch.sh
 1. 增加真实上游 remote
 2. 建立 fork 仓库
 3. 用源码构建替代直接维护 site-packages
+
+## 仓库边界
+
+- 这个仓库默认不追踪运行态会话和记忆数据
+- 运行态数据仍以 `/srv/apps/jiuwenclaw/data/` 和运行目录为准
+- 如果需要问题复盘，单独备份数据，不要直接提交到源码仓
